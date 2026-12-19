@@ -1,0 +1,38 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/3rdi",
+  "purpose": "Dependency-free observer-local projection compiler; separates occurrence, availability, attention and relevance.",
+  "useme": "README.md",
+  "capabilities": [
+    {
+      "id": "projection.compile",
+      "summary": "Compile a declared observer cut into a projection receipt",
+      "inputs": [
+        "3rdi-field",
+        "cut-id"
+      ],
+      "outputs": [
+        "projection-receipt"
+      ],
+      "effects": [
+        "read-supplied-json"
+      ],
+      "source": "skills/3rdi/scripts/compile_projection.py",
+      "state": "implemented"
+    }
+  ],
+  "neighbors": [
+    {
+      "repository": "the-static-collective/LOADOUT",
+      "relation": "prospective context selection"
+    },
+    {
+      "repository": "the-static-collective/free-graph",
+      "relation": "source-described provenance neighbor"
+    },
+    {
+      "repository": "the-static-collective/static-workbench",
+      "relation": "prospective context lens"
+    }
+  ]
+}
