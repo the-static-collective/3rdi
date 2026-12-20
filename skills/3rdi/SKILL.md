@@ -69,3 +69,7 @@ python3 skills/3rdi/scripts/run_labs.py --check
 ```
 
 The bundled compiler is a reference implementation—not a production event store, permission system, numerical CRS engine, historical truth engine, or universal truth machine. Frontier fixtures and experiments belong behind repo-owned references rather than being copied into the entrypoint.
+
+## Optional source-to-source codegen witness
+
+When a task requires observing a deterministic code-writing transformation across distinct source/derived states, see [CODEGEN-COMMONS-001 observer bridge](../../research/CODEGEN-COMMONS-001-OBSERVER-BRIDGE.md). It points to ALEX's external technical-source catalog; it is not a new 3rdi kernel operation, proof of equivalence, or execution permission.
